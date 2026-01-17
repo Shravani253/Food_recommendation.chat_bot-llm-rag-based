@@ -1,0 +1,10 @@
+typing-extensions
+python-dotenv
+google-generativeai
+chromadb
+sentence-transformers
+numpy
+streamlit
+jsonschema
+
+
